@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo System Simulator with Daily Quests</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="system-container">
+        <div class="header">【SYSTEM】 <span id="userInfo"></span> <button onclick="logout()" style="float: right; padding: 5px 10px; font-size: 12px;">Logout</button></div>
+        
+        <div class="stats">
+            <h3>Player Stats</h3>
+            <div class="level-up" id="levelDisplay">Level: 1</div>
+            <div class="xp-bar">
+                <div class="xp-fill" id="xpFill"></div>
+            </div>
+            <div id="xpText">XP: 0 / 100</div>
+            <div class="stat-row">Strength: <span id="strength">10</span></div>
+            <div class="stat-row">Agility: <span id="agility">10</span></div>
+            <div class="stat-row">Vitality: <span id="vitality">10</span></div>
+            <div class="stat-row">Intelligence: <span id="intelligence">10</span></div>
+            <div id="statPoints">Stat Points: 0</div>
+            <div style="display: flex; gap: 5px; flex-wrap: wrap;">
+                <button onclick="allocateStat('strength')">+STR</button>
+                <button onclick="allocateStat('agility')">+AGI</button>
+                <button onclick="allocateStat('vitality')">+VIT</button>
+                <button onclick="allocateStat('intelligence')">+INT</button>
+            </div>
+        </div>
+        
+        <div class="quests">
+            <h3>Daily Quests</h3>
+            <div id="questList"></div>
+            <button onclick="generateNewDailyQuest()" style="margin-top: 10px;">Get New Daily Quest</button>
+        </div>
+        
+        <div class="custom-quest">
+            <h3>Create Custom Quest</h3>
+            <input type="text" id="questName" placeholder="Quest Name (e.g., Squats x20)">
+            <input type="number" id="questXp" placeholder="Base XP Reward (e.g., 20)">
+
+            <button onclick="addCustomQuest()">Add Quest</button>
+        </div>
+        
+
+        
+        <video id="webcam" autoplay></video>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

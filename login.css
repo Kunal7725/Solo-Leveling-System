@@ -1,0 +1,92 @@
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #0c0c0c, #1a1a2e);
+    color: #00bfff;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.login-container {
+    background: rgba(0, 191, 255, 0.1);
+    border: 2px solid #00bfff;
+    border-radius: 10px;
+    padding: clamp(20px, 5vw, 30px);
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 0 20px rgba(0, 191, 255, 0.5);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.header {
+    font-size: clamp(20px, 6vw, 24px);
+    margin-bottom: clamp(20px, 5vw, 30px);
+    text-shadow: 0 0 10px #00bfff;
+}
+
+.form-section {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: clamp(10px, 3vw, 12px);
+    margin: 10px 0;
+    background: rgba(0, 0, 0, 0.5);
+    color: #00bfff;
+    border: 1px solid #00bfff;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: clamp(14px, 4vw, 16px);
+    box-sizing: border-box;
+    min-height: 40px;
+}
+
+button {
+    width: 100%;
+    background: #00bfff;
+    color: #000;
+    border: none;
+    padding: clamp(10px, 3vw, 12px);
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: clamp(14px, 4vw, 16px);
+    transition: background 0.3s;
+    margin: 10px 0;
+    min-height: 44px;
+    touch-action: manipulation;
+}
+
+button:hover {
+    background: #0099cc;
+}
+
+.link {
+    color: #ffd700;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: clamp(12px, 3.5vw, 14px);
+}
+
+.link:hover {
+    color: #ffed4e;
+}
+
+/* Mobile specific adjustments */
+@media (max-width: 480px) {
+    body {
+        padding: 5px;
+    }
+    
+    .login-container {
+        margin: 10px;
+        padding: 15px;
+    }
+}

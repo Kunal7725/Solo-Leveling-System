@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo System - Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="header">【SYSTEM LOGIN】</div>
+        
+        <div id="loginForm" class="form-section">
+            <h3>Enter the System</h3>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button onclick="login()">Login</button>
+            <p>Don't have an account? <span onclick="showRegister()" class="link">Register</span></p>
+        </div>
+        
+        <div id="registerForm" class="form-section" style="display: none;">
+            <h3>Create Hunter Profile</h3>
+            <input type="text" id="regUsername" placeholder="Username">
+            <input type="password" id="regPassword" placeholder="Password">
+            <input type="password" id="confirmPassword" placeholder="Confirm Password">
+            <button onclick="register()">Create Account</button>
+            <p>Already have an account? <span onclick="showLogin()" class="link">Login</span></p>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
